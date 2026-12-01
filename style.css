@@ -1,5 +1,5 @@
 :root {
-  --navy:#12305a; --blue:#1d5fbf; --orange:#f26a1b; --orange-dark:#d85a10;
+  --navy:#125a23; --blue:#22bf1d; --orange:#f24d1b; --orange-dark:#d85a10;
   --ink:#1b2430; --line:#e1e5ea; --bg:#f5f6f8; --bar:64px;
 }
 * { box-sizing:border-box; margin:0; }
